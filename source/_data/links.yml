@@ -1,0 +1,27 @@
+banner_suffix:
+links:
+  - class_name: 历来使用过的hexo主题
+    descr: Hexo主题。
+    type: item
+    suffix:
+    link_list:
+      - name: redefine 主题文档 # 友链名称
+        link: https://redefine-docs.ohevan.com/zh/introduction
+        avatar: https://redefine-docs.ohevan.com/favicon.ico
+        descr: 主题文档。 # 友链简介
+      - name: keep 主题文档
+        link: https://keep-docs.xpoet.cn/
+        avatar: https://keep-docs.xpoet.cn/images/logo.svg
+        descr: 主题文档。 # 友链简介
+      - name: Theme Solitude
+        link: https://solitude.js.org/
+        avatar: https://solitude.js.org/favicon.png
+        descr: Theme Solitude 文档。
+      - name: 伍拾柒博客
+        link: https://www.efu.me/
+        avatar: https://cdn.lightxi.com/cloudreve/uploads/2025/02/14/yY8tgUJU_891fe376065dc8b9eacecfde3b6b6e8f.jpg
+        descr: 伍拾柒博客。
+      - name: 问小白
+        link: https://www.wenxiaobai.com/
+        avatar: https://www.wenxiaobai.com/new_favicon.ico
+        descr: 免费使用Deepseek
